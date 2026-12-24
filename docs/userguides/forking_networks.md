@@ -54,6 +54,8 @@ ethereum:
       upstream_provider: alchemy
 ```
 
+> **Note on pinned `block_number` forks:** Forking at a historical block requires an archive-capable upstream RPC endpoint; pruned nodes return missing-state errors on older blocks. You can quickly verify archive availability before starting a fork by running `eth_getBalance` at the target hex block number (for example, `0x1036640` for block `17000000`). To compare archive-capable Ethereum RPC plans and rate limits, see [ethereum.chain.love](https://ethereum.chain.love).
+
 ## Forking Plugin Networks
 
 You can also fork L2 plugin networks.
